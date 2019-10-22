@@ -1,2 +1,7 @@
 ## Previous Progress
 Completed basic autocrop functionality. Need to test corner cases
+## Assigned Features - Due by 10/22/2019
+### Yash - FR8: Manual adjustment post crop
+### Tyler - FR6: Dropdown floating notification button
+### Sabih - FR12: File overwrite and GUI work
+### Shane - FR16: Detect if photo is from instagram
