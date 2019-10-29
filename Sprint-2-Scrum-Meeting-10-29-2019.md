@@ -4,4 +4,4 @@ Completed basic autocrop functionality. Need to test corner cases
 ### Yash - FR8: Manual adjustment post crop, continue work
 ### Tyler - FR6: Dropdown floating notification button, continue work
 ### Sabih - FR12: File overwrite and GUI work
-### Shane - FR16: Completed basic instagram detection, going to add google firebase to 
+### Shane - FR16: Completed basic instagram detection, going to add google firebase for more sophisticated detection.
