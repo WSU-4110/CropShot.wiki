@@ -1,9 +1,9 @@
-_**# MEETING NOTES**_
+_**MEETING NOTES**_
 
-**## September 24 - Week 4**
+** September 24 - Week 4**
 * Discussed Sprint One Goals
  1. Sabih: Should display the users file system and allow them to choose a specific photo
- 2. Yash: Discover how to and how much cropping can be done programmatically
+ 2. Yash: Discover how to and how much cropping can be programmed for our application
  3. Tyler: Discover how to create a drop down notification and how pressing that notification can call a function
  4. Shane: Research if overwriting the screenshot button functionality is possible and try to implement a simple version of it
 
@@ -30,6 +30,9 @@ Group Member Time per week: 8 Hours
 Once all of the desired objectives were completed, the focus was to put all of the features that we all completed together and to prepare for our presentation # 2 (our first demo). 
 
 Group Member Time per week : 10 Hours
+
+**## October 3 - Week 5**
+
 
 
  
