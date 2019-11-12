@@ -31,7 +31,21 @@ Once all of the desired objectives were completed, the focus was to put all of t
 
 Group Member Time per week : 10 Hours
 
-**October 3 - Week 5**
+**October 8 - Week 6**
+*Completed Demo and briefly discussed topics for our next meeting. Once demo presentation was completed, we continued to work on perfecting the demo.
+
+**October 10 - Week 6**
+*Discussed Sprint Two Goals
+ 1. Sabih: Create post crop user interface and functionalities
+ 2. Yash: Implement manual cropping into the application
+ 3. Shane: Work on Auto Crop functionalities
+ 4. Tyler: Work on Auto Crop functionalities
+
+Because of the degree of work, it was required for Shane and Tyler to work on the Auto Crop functionalities together. Every member also had an objective to research what functions would be necessary for our code
+
+**October 15 - Week 7**
+
+
 
 
 
