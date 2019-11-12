@@ -1,4 +1,4 @@
-_**#MEETING NOTES**_
+_**# MEETING NOTES**_
 
 **##September 24 - Week 4**
 * Discussed Sprint One Goals
