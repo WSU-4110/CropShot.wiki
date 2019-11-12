@@ -97,6 +97,8 @@ Group Member Time per week : 10 Hours
 
 Because of the workload for the push down notification, Sabih and Tyler will be working on the implementation together
 
+Group Member Time per week: 4 Hours
+
 
  
 
