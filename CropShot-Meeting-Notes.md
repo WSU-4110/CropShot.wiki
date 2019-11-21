@@ -99,6 +99,35 @@ Because of the workload for the push down notification, Sabih and Tyler will be 
 
 Group Member Time per week: 4 Hours
 
+**November 12- Week 11**
+*Work on Completing Features towards Application Completion
+ 1. Yash: Created a settings page. Continuing to work on minor features (dark mode, etc.)
+ 2. Shane: Completed getting text detection on images
+ 3. Tyler: Continue working on Push Down Notification Code
+ 4. Sabih: Work on perfecting the code to save, overwrite, and discard multiple bitmaps
+
+**November 14- Week 11**
+*Work on Sprint 3 Goals
+ 1. Yash: Work on layout and algorithm for refactoring code
+ 2. Shane: Work on layout and algorithm for refactoring code
+ 3. Tyler: Continue working on Push Down Notification Code
+ 4. Sabih: Fixing bug issues 
+
+Group Member Time per week: 10 Hours
+
+**November 19- Week 12**
+*Clean up Code and fix bugs 
+ 1. Yash: Finish Refactoring Code and miscellaneous minor features
+ 2. Shane: Finish Refactoring Code
+ 3. Tyler: Continue working on Push Down Notification Code
+ 4. Sabih: Bug Fixing
+
+**November 21- Week 12**
+*Finish Project
+ 1. Yash: Completed creating extra features
+ 2. Shane: Refactored all code
+ 3. Tyler: Completed Push Down Notification Code
+ 4. Sabih: Perfected Post Cropping User Interface Code
 
  
 
