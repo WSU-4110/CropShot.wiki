@@ -129,5 +129,8 @@ Group Member Time per week: 10 Hours
  3. Tyler: Completed Push Down Notification Code
  4. Sabih: Perfected Post Cropping User Interface Code
 
- 
+Group Member Time per week: 12 Hours
+
+**November 26- Week 13**
+* Final Changes : The last week will be used to complete all features and ensure that our demo and presentation is ready. Project is completed and perfecting everything about the project is the priority and goal for this week. 
 
