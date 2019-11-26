@@ -67,17 +67,17 @@ Group Member Time per week : 8 Hours
 * This meeting ensured that all of our Sprint 2 goals were completed and pushed onto our master branch. The group members met together and reviewed each others code and combined the branches together. Then we used this time to work on our class assignments. 
 
 **October 24 - Week 8**
-*Sprint Two got completed ahead of schedule, so this meeting was conducted to work on our presentation #3 and to ensure that our demo was working properly. 
+* Sprint Two got completed ahead of schedule, so this meeting was conducted to work on our presentation #3 and to ensure that our demo was working properly. 
 
 Week 8 was a preparation week for our group to put our branches together and to have our demo ready for presenting. 
 
 Group Member Time per Week : 6 Hours
 
 **October 29 - Week 9**
-*Although Sprint Two was completed, there were a few bugs and problems that were occurring with specific cases for our application. This meeting was used to debug our code line by line as a group and fix all bugs and errors that occurred. 
+* Although Sprint Two was completed, there were a few bugs and problems that were occurring with specific cases for our application. This meeting was used to debug our code line by line as a group and fix all bugs and errors that occurred. 
 
 **October 31 - Week 9**
-*Perfect Sprint Two functions and code
+* Perfect Sprint Two functions and code
  1. Yash: Manual Adjustment post crop (100% complete)
  2. Tyler: Dropdown Notification button (Sprint 3 Objective) 
  3. Sabih: File Overwrite and GUI work (100% complete)
@@ -86,10 +86,10 @@ Group Member Time per Week : 6 Hours
 Group Member Time per week : 10 Hours
 
 **November 5- Week 10**
-*Completed Presentation # 3 and ran our demo. 
+* Completed Presentation # 3 and ran our demo. 
 
 **November 7 - Week 10**
-*Discussed Sprint Three Goals
+* Discussed Sprint Three Goals
  1. Yash: Refactor code and implement smaller features (such as dark mode)
  2. Shane: Use machine learning to have text detection on images
  3. Tyler: Push Down Notification Code
@@ -100,14 +100,14 @@ Because of the workload for the push down notification, Sabih and Tyler will be 
 Group Member Time per week: 4 Hours
 
 **November 12- Week 11**
-*Work on Completing Features towards Application Completion
+* Work on Completing Features towards Application Completion
  1. Yash: Created a settings page. Continuing to work on minor features (dark mode, etc.)
  2. Shane: Completed getting text detection on images
  3. Tyler: Continue working on Push Down Notification Code
  4. Sabih: Work on perfecting the code to save, overwrite, and discard multiple bitmaps
 
 **November 14- Week 11**
-*Work on Sprint 3 Goals
+* Work on Sprint 3 Goals
  1. Yash: Work on layout and algorithm for refactoring code
  2. Shane: Work on layout and algorithm for refactoring code
  3. Tyler: Continue working on Push Down Notification Code
@@ -116,14 +116,14 @@ Group Member Time per week: 4 Hours
 Group Member Time per week: 10 Hours
 
 **November 19- Week 12**
-*Clean up Code and fix bugs 
+* Clean up Code and fix bugs 
  1. Yash: Finish Refactoring Code and miscellaneous minor features
  2. Shane: Finish Refactoring Code
  3. Tyler: Continue working on Push Down Notification Code
  4. Sabih: Bug Fixing
 
 **November 21- Week 12**
-*Finish Project
+* Finish Project
  1. Yash: Completed creating extra features
  2. Shane: Refactored all code
  3. Tyler: Completed Push Down Notification Code
