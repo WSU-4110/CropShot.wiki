@@ -15,8 +15,8 @@ Group Member Time per week: 8 Hours
 
 **October 1 - Week 5**
 * Completed the basic programming for our project
-  1. Shane: Created the basic/starting user interface. Task is to work on further creating a more acceptable interface.
-  2. Sabih: Implemented code which allows the user to open the their gallery and select an image. Task is to increase functionality and options when selecting an image and also saving new images.
+  1. Shane: Created the basic/starting user interface. Task is to work on further creating a more acceptable interface. As well as implementing code to select an image from the gallery.
+  2. Sabih: Took the gallery code written by Shane and used it to store an image in the main app by displaying it, and holding it as a bitmap.
  3. Tyler: Converted an image from the gallery so that it can be cropped. Task is to hard code an automatic crop where the image crops depending on certain dimensions.
  4. Yash: Found examples or a manual cropping features. Task is to implement a project which strictly crops an image both in the gallery and when taking an image from the camera. 
 
