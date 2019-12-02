@@ -126,11 +126,15 @@ Group Member Time per week: 10 Hours
 * Finish Project
  1. Yash: Completed creating extra features
  2. Shane: Refactored all code
- 3. Tyler: Completed Push Down Notification Code
+ 3. Tyler: Made progress on Push Down Notification Code
  4. Sabih: Perfected Post Cropping User Interface Code
 
 Group Member Time per week: 12 Hours
 
 **November 26- Week 13**
 * Final Changes : The last week will be used to complete all features and ensure that our demo and presentation is ready. Project is completed and perfecting everything about the project is the priority and goal for this week. 
+ 1. Yash: Finished Settings page and dark mode integration
+ 2. Shane: Completed file scanning for auto cropping
+ 3. Tyler: Completed Push Down Notification Code
+ 4. Sabih: Finished file save and overwrite
 
