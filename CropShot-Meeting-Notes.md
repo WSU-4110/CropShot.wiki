@@ -136,10 +136,10 @@ Group Member Time per week: 12 Hours
  1. Yash: Finished Settings page and dark mode integration
  2. Shane: Completed file scanning for auto cropping
  3. Tyler: Completed Push Down Notification Code
- 4. Sabih: Finished file save and overwrite
+ 4. Sabih: Finished file save and overwrite, worked on linking to other functions
 
 **December 03- Week 14** - Sprint Three Demo
 * Showed off the final product 
 
 **December 05- Week 14** - Sprint Three Retrospective
-* Discussed minor adjustments to finalize the project
+* Discussed adjustments, feature changes, and bugfixes to finalize the project
